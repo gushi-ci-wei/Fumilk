@@ -1,0 +1,37 @@
+/* 正是样本 */
+p{
+    font-family: 宋体;
+    color: rgb(177, 188, 117);
+    }
+
+    /* 故事标题样式 */
+    h2{
+        font-family: 宋体;
+        color:aqua;}
+
+    .container{width:1200px;
+               margin:0 auto;
+               overflow:hidden;}
+
+            P{font-family: 楷体;
+                color: rgb(79, 174, 174);
+            }
+            h1{color: aliceblue;}
+            h2{color: brown;}
+            nav ul li{
+                float: left;
+                margin: 20px;
+                padding:5px;
+            }
+
+            nav ul{
+                float: left;
+                margin-top: 0px;
+                padding: 0%;
+            }
+    
+            nav form{
+                float: left;
+                margin: 10px;
+                padding: 5%;
+            }

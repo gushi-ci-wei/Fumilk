@@ -1,0 +1,202 @@
+<!DOCTYPE html> <!--申明是html的文档-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="zhangsan">
+        <meta name="keywords" content="古诗，诗词，历史，文化">
+        <title>古诗词网</title>
+        <link href="css\style.css" rel="stylesheet" type="css\style.css" />
+        <style>
+            P{font-family: 楷体;
+                color: rgb(79, 174, 174);
+            }
+            h1{color: rgb(72, 136, 193);}
+            h2{color: rgb(18, 143, 64);}
+            nav ul li{
+                float: left;
+                margin: 20px;
+                padding:5px;
+            }
+
+            nav ul{
+                float: left;
+                margin-top: 0px;
+                padding: 0%;
+            }
+    
+            nav form{
+                float: left;
+                margin: 10px;
+                padding: 5%;
+            }
+
+            a:link{
+                text-decoration: none;
+                color: #b71f1f;
+            }
+
+            a:visited{
+                color:rgb(45, 212, 156);
+            }
+
+            a:hover{
+                color:crimson;
+            }
+
+            a:active{
+                outline: 2px solid rgb(24, 76, 232);
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+                <img src="assets\images\banner.jpg" width="1920" height="500" align="center">
+                <p><a href="login.html">登录/注册</a></p>
+        </header>
+        <nav>
+            <a>神秘入口</a>
+            <ul>
+             <li><a href=" ">首页</a ></li>
+             <li><a href="/tangshi.html" target="-self">唐诗</a ></li>
+             <li><a href="/songci.html" target="-self">宋词</a ></li>
+             <li><a href="/yuanqu.html">元曲</a ></li>
+            </ul>
+            <form action="#" method="get">
+             <input type="text" name="search" placeholder="请输入搜索内容">
+             <button type="submit">搜索</button>
+            </form>
+        </nav>
+        <main>
+            <div id="content" style="background-color:#b71f1f;height:100%;width:80%;float:left;" align="center">
+                <div id="daily" style="background-color:#82f3d9;height:80%;width:100%;float:left;" align="center"> 
+                    <h1 style="color: aquamarine;font-family: 楷体;font-size: 40px;">每日推荐</h1>
+                    <h1>学古诗</h1>
+                    <h2>《春晓》</h2>
+                    <h3>孟浩然</h3>
+                    <p>春眠不觉晓，处处闻啼鸟。<br>夜来风雨声，花落知多少。<sup>[1]</sup></p>
+
+                    <h2>《咏鹅》</h2>
+                    <h3>骆宾王<small><sup>[2]</sup></small></h3>
+                    <p>鹅鹅鹅，曲项向天歌。<sup>[3]</sup><br>白毛浮绿水，红掌拨清波。</p>
+
+                    <h2>《鹊桥仙·纤云弄巧》</h2>
+                    <h3>秦观</h3>
+                    <p>纤云弄巧，飞星传恨，银汉迢迢暗度。金风玉露一相逢，便胜却人间无数。<br/>
+                    柔情似水，佳期如梦，忍顾鹊桥归路。<br>两情若是久长时，又岂在朝朝暮暮。</p>
+
+                    <hr width="98%">
+                    <p>注释：<br>1.这首诗描写了春天的景色和<strong>鸟鸣声</strong>，表达了作者对春天的喜爱之情。</p>
+                    <p>2.骆宾王是<b>唐代</b>著名诗人，与王勃，杨炯，卢照邻并称“<ins>初唐四杰</ins>”。</p>
+                    <p>3.这首诗描写了鹅的形态和动作，表达了作者对鹅的喜爱之情。</p>
+                </div>
+                <div id="bibei" style="background-color:#bdc0b5;height:20%;width:100%;float:left;" align="center"> 
+                    <table ruies="group" frame="hsides">
+                        <caption>古诗词必背50首</caption>
+                        <thead>
+                            <tr> 
+                                <th>古诗名</th>
+                                <th>作者</th>
+                                <th>朝代</th>
+                                <th>推荐指数</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>《春晓》</td>
+                                <td>孟浩然</td>
+                                <td>【唐】</td>
+                                <td>⭐⭐⭐</td>
+                            </tr>
+                            <tr>
+                                <td>《咏鹅》</td>
+                                <td>骆宾王</td>
+                                <td>【宋】</td>
+                                <td>⭐⭐</td>
+                            </tr>
+                            <tr>
+                                <td>《鹊桥仙·纤云弄巧》</td>
+                                <td>秦观</td>
+                                <td>【北宋】</td>
+                                <td>⭐</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td>总计50，共2000字</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                    </div>
+                </div>
+            <div id="fenlel" style="background-color:#f4f1e2;height:100%;width:20%;float:left;">
+                <h1>古诗词分类</h1>
+                    <ul>
+                        <li>写花
+                            <ul>
+                                <li>春天
+                                    <ul>
+                                        <li>药勺 </li>
+                                        <li>杜丹</li>
+                                    </ul>
+                                </li>
+                                <li>夏天
+                                    <ul>
+                                        <li>荷花</li>
+                                        <li>月季</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>写鸟</li>
+                        <li>写景</li>
+                        <li>写人</li>
+                    </ul>
+                    <ul>
+                        <li>咏志</li>
+                        <li>咏物</li>
+                        <li>咏史</li>
+                        <li>咏怀</li>
+                    </ul>
+                    <ol type="1" start="20">
+                        <li>先秦</li>
+                        <li>两汉</li>
+                        <li>魏晋</li>
+                        <li>南北朝</li>
+                        <li>隋唐</li>
+                        <li>五代</li>
+                        <li>宋</li>
+                        <li>元</li>
+                        <li>明</li>
+                        <li>清</li>
+                    </ol>
+            </div>
+        </main>
+        <div id="video-area"  style="height:100%;width: 100%;float: left;"v align="center">
+            <section class="video-section">
+            <div class="video-box">
+                <video controls width="100%">
+                    <source src="assets\images\2fd52d68c8f7bca8cbc8d3d3b188c2d7.mp4.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h1>诗词赏析视频</h1>
+
+            <div class="comment-box"style="width: fit-content;margin:0 auto;">
+                <h3>发表评论</h3>
+                <form action="#" method="post" class="comment-form">
+                    <textarea name="comment" rows="4" placeholder=" "></textarea>
+                    <button type="submit">提交评论</button>
+                    <p>
+                        <button type="button" class="video-button">点赞</button>
+                        <button type="button" class="video-button">投币</button>
+                        <button type="button" class="video-button">收藏</button>
+                    </p>
+                </form>
+            </div>
+        </section>
+        <footer style="text-align: center">
+            <img src="assets/images/logo.png" width="380" height="80" alt="古诗词网">
+            <p>联系方式：180********<br><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
+        </footer>
+    </body>
+</html>

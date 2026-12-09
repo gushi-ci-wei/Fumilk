@@ -1,0 +1,25 @@
+/* id选择器 */
+#content{
+    background-color: #EEEEEE;
+    height:100%;
+    width:80%;
+    float:left;
+}
+#bibe{
+    background-color: #7ab249;height:20%;width:100%;float:left;
+}
+#daily{
+    background-color: #b78585;height:80%;width:100%;float:left;
+}
+#menu{
+    background-color: #479687;height:100%;width:20%;float:left;
+}
+/* 通配符选择器 */
+*{
+    text-align: center;
+    font-family: "宋体";
+}
+#pic{
+    box-shadow: 10px 5px 5px rgb(59, 145, 179);
+    border-style: dotted;
+}
