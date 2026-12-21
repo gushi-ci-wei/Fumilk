@@ -1,25 +1,130 @@
-/* id选择器 */
-#content{
-    background-color: #EEEEEE;
-    height:100%;
-    width:80%;
-    float:left;
+/* 全局重置，防止padding撑破盒子 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
-#bibe{
-    background-color: #7ab249;height:20%;width:100%;float:left;
+
+p {
+    font-family: 楷体;
 }
-#daily{
-    background-color: #b78585;height:80%;width:100%;float:left;
+h1 {
+    color: rgb(72, 136, 193);
 }
-#menu{
-    background-color: #479687;height:100%;width:20%;float:left;
+h2 {
+    color: rgb(18, 143, 64);
 }
-/* 通配符选择器 */
-*{
+
+/* 导航 */
+nav ul {
+    list-style: none;
+}
+nav ul li {
+    float: left;
+    margin: 20px;
+    padding: 5px;
+}
+nav form {
+    float: left;
+    margin: 10px;
+    padding: 5px;
+}
+
+/* 链接样式 */
+a:link {
+    text-decoration: none;
+    color: #b71f1f;
+}
+a:visited {
+    color: rgb(45, 212, 156);
+}
+a:hover {
+    color: crimson;
+}
+a:active {
+    outline: 2px solid rgb(24, 76, 232);
+}
+
+/* 头部 */
+header {
+    background-color: #78b834;
+}
+header p {
+    background-color: rgb(61, 132, 190);
+    width: 150px;
+    position: absolute;
+}
+
+/* 输入框聚焦 */
+input:focus {
+    outline: 2px solid #3b82f6;
+    border-color: #f94903;
+}
+
+/* 属性选择器 */
+a[target="_blank"] {
+    color: #f94903;
+}
+a[target="_self"] {
+    color: #aceb41;
+}
+
+/* 人工助手按钮 */
+.help-button {
+    position: fixed;
+    bottom: 100px;
+    right: 50px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: transparent;
+    background-image: url(assets/images/helper.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* 左右两栏布局（保留你原来的float，不改flex） */
+#content {
+    width: 80%;
+    float: left;
+    min-height: 600px;
+}
+#bibe {
+    width: 100%;
+    float: left;
+}
+#bibe img,
+#bibe video {
+    width: 100%;
+    display: block;
+}
+#daily {
+    width: 100%;
+    float: left;
+    background-color: #87f1a2;
+    padding: 15px;
+}
+#menu {
+    width: 20%;
+    float: left;
+    min-height: 600px;
+    background-color: #f4e1a2;
+    padding: 15px;
+}
+
+/* 页脚 */
+footer {
     text-align: center;
-    font-family: "宋体";
+    padding: 20px;
+    clear: both;
 }
-#pic{
+
+#pic {
     box-shadow: 10px 5px 5px rgb(59, 145, 179);
     border-style: dotted;
+}
+/* 古诗词分类：全局重置清零了列表缩进，这里补回，让符号落在分类框内 */
+#fenlel ul,
+#fenlel ol {
+    padding-left: 1.5em;
 }
