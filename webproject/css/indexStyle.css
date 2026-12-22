@@ -81,12 +81,36 @@ a[target="_self"] {
     right: 50px;
     width: 100px;
     height: 100px;
+    border: 2px solid #d9b07a;
     border-radius: 50%;
     color: #efe2cb;
-    background-color: transparent;
-    background-image: url(assets/images/helper.png);
-    background-size: cover;
-    background-repeat: no-repeat;
+    font-family: 楷体;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    /* 原来引用的 assets/images/helper.png 并不存在（路径也相对 css 目录写错了），改用深色渐变底 */
+    background-color: #2a211a;
+    background-image: linear-gradient(145deg, #3d2e21, #1b140e);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    animation: helper-pulse 2.4s ease-in-out infinite;
+}
+.help-button:hover {
+    transform: translateY(-4px) scale(1.06);
+    border-color: #ff8a73;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(217, 176, 122, 0.18);
+}
+.help-button:active {
+    transform: translateY(-1px) scale(0.98);
+}
+/* 人工助手按钮呼吸灯（@keyframes 动画） */
+@keyframes helper-pulse {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.18);
+    }
 }
 
 /* 左右两栏布局（保留你原来的float，不改flex） */

@@ -1,26 +1,28 @@
 <!DOCTYPE html> <!--申明是html的文档-->
-<html>
+<html lang="zh-CN">
     <head>
         <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="author" content="zhangsan">
         <meta name="keywords" content="古诗，诗词，历史，文化">
         <title>古诗词网</title>
         <link href="css\indexStyle.css" rel="stylesheet" type="text/css" />
+        <link href="css\style.css" rel="stylesheet" type="text/css" />
 
     </head>
     <body>
         <header>
-                <img src="assets\images\banner.jpg" width="100%" height="500">
+                <img src="assets\images\banner.jpg" width="100%" height="500" alt="古诗词横幅">
                 <p><a href="login.html">登录/注册</a></p>
                 <button class="help-button">人工助手</button>
         </header>
         <nav>
             <a style="margin-left:155px;">神秘入口</a>
             <ul>
-             <li><a href=" ">首页</a ></li>
-             <li><a href="/tangshi.html" target="-self">唐诗</a ></li>
-             <li><a href="/songci.html" target="-self">宋词</a ></li>
-             <li><a href="/yuanqu.html">元曲</a ></li>
+             <li><a href="index.html">首页</a></li>
+             <li><a href="tangshi.html" target="_self">唐诗</a></li>
+             <li><a href="songci.html" target="_self">宋词</a></li>
+             <li><a href="yuanqu.html">元曲</a></li>
             </ul>
             <form action="#" method="get">
              <input type="text" name="search" placeholder="请输入搜索内容">
@@ -57,8 +59,8 @@
                             <ul>
                                 <li>春天
                                     <ul>
-                                        <li>药勺 </li>
-                                        <li>杜丹</li>
+                                        <li>芍药</li>
+                                        <li>牡丹</li>
                                     </ul>
                                 </li>
                                 <li>夏天
@@ -93,7 +95,7 @@
                     </ol>
             </div>
                 <div id="bibei" style="background-color:#bdc0b5;height:auto;width:100%;float:left;clear:both;padding:15px;" align="center"> 
-                    <table ruies="group" frame="hsides">
+                    <table rules="groups" frame="hsides">
                         <caption>古诗词必背50首</caption>
                         <thead>
                             <tr> 
@@ -132,7 +134,7 @@
                     </div>
                 </div>
         </main>
-        <div id="video-area"  style="height:100%;width: 100%;float: left;"v align="center">
+        <div id="video-area"  style="height:100%;width: 100%;float: left;" align="center">
             <section class="video-section">
                 <div class="video-box">
                 <video controls width="100%">
@@ -158,5 +160,6 @@
             <img src="assets/images/logo.png" width="380" height="80" alt="古诗词网">
             <p>联系方式：180********<br><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
         </footer>
+        </div>
     </body>
 </html>
