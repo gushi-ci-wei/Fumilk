@@ -1,3 +1,4 @@
+/* 全局重置，防止padding撑破盒子 */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -29,29 +30,34 @@ nav form {
     padding: 5px;
 }
 
-/* 链接样式 */
+/* 链接样式（页面底色改为照片暗部色后，链接改用照片扇面的暖金色，保证深色底上清晰） */
 a:link {
     text-decoration: none;
-    color: #b71f1f;
+    color: #d9b07a;
 }
 a:visited {
     color: rgb(45, 212, 156);
 }
 a:hover {
-    color: crimson;
+    color: #ff8a73;
 }
 a:active {
     outline: 2px solid rgb(24, 76, 232);
 }
 
-/* 头部 */
+/* 头部（底色同横幅照片暗部，避免横幅下方露出色条） */
 header {
-    background-color: #78b834;
+    background-color: #110e09;
 }
 header p {
     background-color: rgb(61, 132, 190);
     width: 150px;
     position: absolute;
+}
+/* 蓝色块里的“登录/注册”用白字，深色底上更清楚 */
+header p a:link,
+header p a:visited {
+    color: #ffffff;
 }
 
 /* 输入框聚焦 */
@@ -76,13 +82,14 @@ a[target="_self"] {
     width: 100px;
     height: 100px;
     border-radius: 50%;
+    color: #efe2cb;
     background-color: transparent;
     background-image: url(assets/images/helper.png);
     background-size: cover;
     background-repeat: no-repeat;
 }
 
-/* 左右两栏布局 */
+/* 左右两栏布局（保留你原来的float，不改flex） */
 #content {
     width: 80%;
     float: left;
@@ -122,8 +129,25 @@ footer {
     box-shadow: 10px 5px 5px rgb(59, 145, 179);
     border-style: dotted;
 }
-
+/* 古诗词分类：全局重置清零了列表缩进，这里补回，让符号落在分类框内 */
 #fenlel ul,
 #fenlel ol {
     padding-left: 1.5em;
+}
+
+/* 页面背景：与横幅照片的暗部背景同色（取自 banner.jpg 暗部平均色 #110e09） */
+body {
+    background-color: #110e09;
+}
+
+/* 深色背景区域（导航 / 视频赏析 / 页脚）上的文字：暖纸白，和照片里的扇面纸色呼应 */
+nav,
+#video-area,
+footer {
+    color: #efe2cb;
+}
+
+/* 页脚 logo 原是黑字红印，在深色背景上反相成暖白字、印章仍保持红色 */
+footer img {
+    filter: invert(1) hue-rotate(180deg);
 }

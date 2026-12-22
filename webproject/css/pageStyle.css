@@ -1,0 +1,38 @@
+/* 子页面（唐诗 / 宋词 / 元曲 / 登录 / 注册）公共样式 */
+
+/* 页面背景：与首页横幅照片暗部同色（取自 banner.jpg 暗部平均色 #110e09） */
+body {
+    background-color: #110e09;
+    color: #efe2cb;
+}
+
+/* 链接：沿用首页的暖金 / 青绿 / 珊瑚橙配色，深色底上更清晰 */
+a:link {
+    text-decoration: none;
+    color: #d9b07a;
+}
+a:visited {
+    color: rgb(45, 212, 156);
+}
+a:hover {
+    color: #ff8a73;
+}
+
+/* 分割线在深色底上提亮一点 */
+hr {
+    border-color: #5a4a33;
+}
+
+/* 输入区域保持浅底深字，避免和页面深色背景混在一起 */
+textarea,
+input,
+select,
+button {
+    color: #222222;
+    background-color: #f7f3ea;
+}
+
+/* 页脚 logo 原是黑字红印，在深色背景上反相成暖白字、印章仍保持红色 */
+footer img {
+    filter: invert(1) hue-rotate(180deg);
+}
